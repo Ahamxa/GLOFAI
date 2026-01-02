@@ -1,0 +1,11 @@
+pyyaml
+folium
+geopandas
+rasterstats
+rasterio
+osmnx
+flask
+dotenv
+pystac_client
+planetary_computer
+odc

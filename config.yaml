@@ -1,0 +1,18 @@
+region_name: "Gilgit District, Gilgit-Baltistan, Pakistan"
+crs: "EPSG:4326"
+meter_crs: "EPSG:32644"   # used elsewhere when you need meter-accurate buffers
+
+dem:
+  # Ordered preference list; script will try each until one works
+  demtypes: ["COP30", "SRTMGL1_E", "SRTMGL1"]
+  api_key: "5d6a4e8acfbf34b9a1b0fdb43a0367be"
+  timeout_sec: 180
+  retries: 3
+  retry_sleep_sec: 5
+
+buffers:
+  river_m: 500
+  road_m: 300
+
+risk_thresholds:
+  slope_deg_high: 30
